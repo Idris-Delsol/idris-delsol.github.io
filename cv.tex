@@ -1,0 +1,137 @@
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage[margin=2.2cm]{geometry}
+\usepackage{enumitem}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{titlesec}
+\definecolor{accent}{HTML}{205A47}
+\usepackage[colorlinks=true,urlcolor=accent]{hyperref}
+
+\hypersetup{pdftitle={Academic CV -- Idris Delsol}, pdfauthor={Idris Delsol}}
+\setlength{\parindent}{0pt}
+\setlist{leftmargin=*, itemsep=0.35em, topsep=0.3em}
+\titleformat{\section}{\large\bfseries\color{accent}}{}{0pt}{}[\vspace{2pt}\titlerule]
+\titlespacing*{\section}{0pt}{1.2em}{0.5em}
+
+\begin{document}
+
+\noindent
+\begin{minipage}[c]{0.68\textwidth}
+{\Huge\bfseries\color{accent} Idris Delsol}\par
+\smallskip
+PhD student in quantum information theory\par
+Inria, QInfo team / ENS de Lyon\par
+46 Allée d’Italie, 69007 Lyon, France\par
+\href{mailto:idris.delsol@inria.fr}{idris.delsol@inria.fr}
+% Add your personal website once published:
+% \quad\href{https://idrisdelsol.github.io/}{Personal website}
+\end{minipage}\hfill
+\begin{minipage}[c]{0.27\textwidth}
+  \raggedleft
+  \includegraphics[width=\linewidth,height=32mm,keepaspectratio]{portrait.jpg}
+\end{minipage}
+
+\section*{Research interests}
+I study the complexity of computing quantities such as quantum channel
+capacities and transmission success probabilities, and how to approximate them
+efficiently. I also investigate efficient ways to protect quantum information
+against channel noise.
+
+\section*{Education}
+\begin{itemize}[label={}]
+  \item \textbf{PhD in progress}, ENS de Lyon.\par
+    Doctoral contract with Inria, QInfo team. Supervisor: Omar Fawzi.
+    % Add the start year, expected completion date and thesis title if available.
+  \item \textbf{Diplôme d’ingénieur}, Télécom Paris, 2024.\par
+    French master’s-level engineering degree with a specialization in quantum information technologies.
+  \item \textbf{Preparatory classes (CPGE)}, Lycée Louis-le-Grand, 2019--2021.
+  % \item \textbf{AbiBac}, secondary school, year (optional).
+\end{itemize}
+
+\section*{Research experience}
+\begin{itemize}[label={}]
+  \item \textbf{Research internship, Freie Universität Berlin} · February--July 2024\par
+    Supervisor: Philippe Faist. Studied how evolving a quantum code between
+    rounds of error correction affects the correction process.
+  \item \textbf{Research project, Télécom Paris} · September 2023--January 2024\par
+    Supervisor: Cambyse Rouzé. Investigated how to generalize cat qubits to
+    even-order dissipation and whether decoding and re-encoding them can cause
+    irreversible information loss.
+  \item \textbf{Research project, Télécom Paris} · September 2022--July 2023\par
+    Supervisor: Olivier Rioul. Explored how Shannon's lattice theory of
+    information can be used to derive criteria for perfect reconstruction.
+    This project led to the article published in \emph{Entropy} in 2024.
+\end{itemize}
+
+\section*{Publications}
+\subsection*{Journal articles}
+\begin{itemize}[label={}]
+  \item \textbf{Computational Aspects of the Trace Norm Contraction Coefficient}\par
+    Idris Delsol, Omar Fawzi, Jan Kochanowski, Akshay Ramachandran.\par
+    \href{https://doi.org/10.1109/TIT.2026.3743741}{\emph{IEEE Transactions on Information Theory}},
+    vol. 72, no. 12, pp. 9324--9343, 2026.
+  \item \textbf{An Information Theoretic Condition for Perfect Reconstruction}\par
+    Idris Delsol, Olivier Rioul, Julien Béguinot, Victor Rabiet, Antoine Souloumiac.\par
+    \href{https://doi.org/10.3390/e26010086}{\emph{Entropy}},
+    vol. 26, no. 1, art. 86, 2024.
+\end{itemize}
+
+\subsection*{Conference proceedings}
+\begin{itemize}[label={}]
+  \item \textbf{Computational Complexity of Optimally Encoding a Qubit}\par
+    Idris Delsol, Omar Fawzi, Akshay Ramachandran.\par
+    \href{https://doi.org/10.1109/ISIT62367.2026.11654117}{\emph{Proceedings of IEEE ISIT 2026}},
+    pp. 1--6. Extended preprint: \href{https://arxiv.org/abs/2612.35413}{arXiv:2612.35413}.
+  \item \textbf{Emulation Capacity Between Idempotent Channels}\par
+    Idris Delsol, Omar Fawzi, Li Gao, Mizanur Rahaman.\par
+    \href{https://doi.org/10.1109/ISIT62367.2026.11653821}{\emph{Proceedings of IEEE ISIT 2026}},
+    pp. 1--6. Extended preprint: \href{https://arxiv.org/abs/2511.16299v3}{arXiv:2511.16299v3}.
+\end{itemize}
+
+% \section*{Preprints}
+% List standalone preprints here. Link extended versions from the corresponding
+% conference entry above.
+
+\section*{Honors}
+Finalist for the Jack K. Wolf Student Paper Award, IEEE ISIT 2026, Guangzhou.
+
+\section*{Selected talks}
+\begin{itemize}[label={}]
+  \item \textbf{IEEE ISIT 2026}, Guangzhou.\par
+    \emph{Emulation Capacity Between Idempotent Channels} and
+    \emph{Computational Complexity of Optimally Encoding a Qubit}.
+  \item \textbf{Beyond IID 2026}, Shenzhen.\par
+    \emph{Emulation Capacity Between Idempotent Channels} and
+    \emph{Computational Complexity of Optimally Encoding a Qubit}.
+%  \item \textbf{LaBRI Quantum Computation and Information Group Seminar},
+%    Talence. Invited talk.\par
+%    \emph{An Information Theoretic Condition for Perfect Reconstruction}.
+  \item \textbf{QIP 2026}, Riga. Joint presentation.\par
+    \emph{Computational Aspects of the Trace Norm Contraction Coefficient}.
+  \item \textbf{JIQ 2026}, Bordeaux.\par
+    \emph{Computational Aspects of the Trace Norm Contraction Coefficient}.
+\end{itemize}
+
+%\section*{Posters}
+%\emph{Emulation Capacity between Idempotent Channels}. Presented at
+%Beyond IID, Garching (July 2025), and the MAQI Summer School,
+%Université Paris-Saclay (June 2025).
+
+\section*{Teaching}
+\textbf{Teaching Assistant}, Quantum Computer Science (QCS), ENS de Lyon\par
+September 2025--January 2026. Led tutorial sessions.
+
+\section*{Languages}
+\textbf{French} (native) \quad
+\textbf{English} (C1) \quad
+\textbf{German} (C1)
+
+% Optional sections. Include entries when relevant to the application:
+% \section*{Academic service}
+% Reviewing, event organization, outreach or mentoring.
+
+\end{document}
